@@ -14,7 +14,9 @@ dist/
 .vscode/
 .idea/
 
-# Notebooks de exploración personal (no forman parte del artefacto)
+# Exploración local
 scratch/
 *.ipynb_checkpoints
+
+# Datos descargados (se entregan aparte, con sus huellas SHA-256)
 datos/*.csv

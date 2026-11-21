@@ -34,9 +34,49 @@ def descargar(destino=CSV, hasta=C.FIN_PRUEBA):
     return out
 
 
+def agregar_ipsa(origen=RAIZ / "datos" / "ipsa_investing.csv", destino=CSV):
+    """Agrega al CSV largo el IPSA exportado a mano desde Investing.com (mercado "IPSA").
+
+    El archivo de Investing trae fechas DD-MM-YYYY y números con coma de miles. La columna de
+    volumen viene vacía y se descarta. El cierre está en la columna "Price".
+    """
+    x = pd.read_csv(origen, encoding="utf-8-sig")
+    num = lambda s: pd.to_numeric(s.astype(str).str.replace(",", ""), errors="coerce")
+    x = pd.DataFrame({"Date": pd.to_datetime(x["Date"], format="%d-%m-%Y"),
+                      "Open": num(x["Open"]), "High": num(x["High"]), "Low": num(x["Low"]),
+                      "Close": num(x["Price"]), "mercado": "IPSA"}).dropna().sort_values("Date")
+    d = pd.read_csv(destino, parse_dates=["Date"])
+    d = pd.concat([d[d.mercado != "IPSA"], x])
+    d.to_csv(destino, index=False)
+    return x
+
+
 def parkinson(high, low):
     """Desviación de Parkinson de un día."""
     return np.sqrt(np.log(high / low) ** 2 / (4 * np.log(2)))
+
+
+def filtro_calidad(d, factor=6.0, plano=0.5, ventana=60):
+    """Marca los días OHLC inconsistentes o con una mecha aislada (un solo extremo disparado).
+
+    Regla 1: Low ≤ Close ≤ High. La apertura queda fuera de esta regla porque en el IPSA, hasta
+    2013, la "apertura" publicada es el cierre del día anterior.
+    Regla 2: sea m la mediana de ln(High/Low) en los `ventana` días previos del mismo mercado. Un
+    día se descarta si su mecha mayor (ln(High/max(O,C)) o ln(min(O,C)/Low)) supera factor·m, su
+    mecha menor queda bajo plano·m y la mecha mayor supera el movimiento de cierre a cierre. En un
+    día de crisis real el rango se abre hacia los dos lados o el cierre lo acompaña (Nikkei,
+    15-mar-2011).
+    Devuelve una serie booleana con True en los días válidos. Cada mercado se revisa por separado.
+    """
+    ok1 = (d.Low <= d.Close * (1 + 1e-6)) & (d.High >= d.Close * (1 - 1e-6))
+    hl = np.log(d.High / d.Low)
+    m = hl.groupby(d.mercado).transform(lambda s: s.shift(1).rolling(ventana, min_periods=20).median())
+    arriba = np.log(d.High / d[["Open", "Close"]].max(axis=1))
+    abajo = np.log(d[["Open", "Close"]].min(axis=1) / d.Low)
+    mayor, menor = np.maximum(arriba, abajo), np.minimum(arriba, abajo)
+    rc = np.log(d.Close).groupby(d.mercado).diff().abs()
+    mecha = (mayor > factor * m) & (menor < plano * m) & (mayor > rc)
+    return ok1 & ~mecha
 
 
 def cargar(csv=CSV, mercados=None, suavizado=C.SUAVIZADO, desde=C.INICIO, hasta=None, filtrar=True):

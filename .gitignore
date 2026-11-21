@@ -1,0 +1,20 @@
+# Entornos y cachés de Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+build/
+dist/
+
+# Sistema operativo y editores
+.DS_Store
+.vscode/
+.idea/
+
+# Notebooks de exploración personal (no forman parte del artefacto)
+scratch/
+*.ipynb_checkpoints
+datos/*.csv

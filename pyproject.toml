@@ -1,0 +1,25 @@
+[project]
+name = "agente"
+version = "0.0.1"
+description = "Agente racional: proyecto semestral de Inteligencia Artificial (Doctorado en IA, 2026)"
+authors = [{ name = "Christopher Castro-Araya", email = "ccastro@doctoradoia.cl" }]
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2",
+    "pandas>=2.2",
+    "scipy>=1.13",
+    "yfinance>=0.2.40",
+]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/agente"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

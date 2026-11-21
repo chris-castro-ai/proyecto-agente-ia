@@ -69,3 +69,61 @@ class Modelo:
     def costo(self, h, w0, w1):
         """Costo de pasar de w0 a w1; rotar sale más caro con volatilidad alta."""
         return float(np.sum(self.c0 * np.exp(self.gamma * (h - self.mu)) * np.abs(w1 - w0)))
+
+    def factibles(self, b):
+        """Acciones del mercado con presupuesto b: None (calma) y los shocks que caben en b."""
+        return [None] + [i for i, (_, c) in self.shocks.items() if c <= b + 1e-9]
+
+    def aplicar(self, m, i):
+        """h de mañana si el mercado juega i (shock o calma)."""
+        return m if i is None else m + self.shocks[i][0]
+
+    def gasto(self, i):
+        """Presupuesto que consume la jugada i."""
+        return 0.0 if i is None else self.shocks[i][1]
+
+    def peor_es(self, h, w, b):
+        """ES de mañana en el nodo mixto.
+
+        p · peor caso factible (calma incluida) + (1 − p) · día sin shock.
+        """
+        m = self.pron(h)
+        peor = max(self.es(self.aplicar(m, i), w) for i in self.factibles(b))
+        return peor if self.p_adv >= 1 else self.p_adv * peor + (1 - self.p_adv) * self.es(m, w)
+
+
+def en_mandato(w):
+    return (C.PISO - 1e-9 <= w.sum() <= C.TECHO + 1e-9 and np.all(w >= -1e-9)
+            and np.all(w <= C.TOPE + 1e-9))
+
+
+def legales(w):
+    """Acciones que respetan el mandato (el escudo): a lo más 1 + 2N + N(N − 1) = 31 con N = 5."""
+    out = [w.copy()]
+    inv = w.sum()
+    n = len(w)
+    for i in range(n):
+        # bajar el mercado i
+        if w[i] >= C.PASO - 1e-9 and inv - C.PASO >= C.PISO - 1e-9:
+            v = w.copy()
+            v[i] -= C.PASO
+            out.append(v)
+        # subir el mercado i
+        if w[i] + C.PASO <= C.TOPE + 1e-9 and inv + C.PASO <= C.TECHO + 1e-9:
+            v = w.copy()
+            v[i] += C.PASO
+            out.append(v)
+    # pasar PASO de i a j
+    for i, j in itertools.permutations(range(n), 2):
+        if w[i] >= C.PASO - 1e-9 and w[j] + C.PASO <= C.TOPE + 1e-9:
+            v = w.copy()
+            v[i] -= C.PASO
+            v[j] += C.PASO
+            out.append(v)
+    return out
+
+
+def grilla_mandato(n=C.N):
+    """Todos los portafolios del mandato en la grilla de PASO (los usa la política estática)."""
+    return [np.array(c) for c in itertools.product(np.arange(0, C.TOPE + 1e-9, C.PASO), repeat=n)
+            if C.PISO - 1e-9 <= sum(c) <= C.TECHO + 1e-9]

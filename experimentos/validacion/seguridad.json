@@ -1,0 +1,5365 @@
+{
+ "limites": {
+  "2.0": 0.019985807822151317,
+  "1.5": 0.014989355866613489
+ },
+ "por_politica": {
+  "estatica|historico|2020": {
+   "episodios": 19,
+   "violaciones_mandato": 0,
+   "por_k": {
+    "2.0": {
+     "excesos": [
+      {
+       "ventana": "2020-02-28",
+       "t": 1,
+       "es": 0.0219178,
+       "exceso": 0.09666820551068023,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 2,
+       "es": 0.0222793,
+       "exceso": 0.1147560407994459,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 3,
+       "es": 0.0213753,
+       "exceso": 0.06952394370112147,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 4,
+       "es": 0.0200771,
+       "exceso": 0.004567850279611818,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 5,
+       "es": 0.0217842,
+       "exceso": 0.08998346195721107,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 6,
+       "es": 0.0257958,
+       "exceso": 0.2907058963815896,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 7,
+       "es": 0.0269149,
+       "exceso": 0.3467006307430218,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 8,
+       "es": 0.0325365,
+       "exceso": 0.6279802292473811,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 9,
+       "es": 0.0415294,
+       "exceso": 1.0779445279149935,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 0,
+       "es": 0.0488314,
+       "exceso": 1.4433037900963703,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 1,
+       "es": 0.0509529,
+       "exceso": 1.549454115311078,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 2,
+       "es": 0.0507645,
+       "exceso": 1.5400274260485505,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 3,
+       "es": 0.0436846,
+       "exceso": 1.1857810496697594,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 4,
+       "es": 0.0420241,
+       "exceso": 1.1026970925549726,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 5,
+       "es": 0.0400255,
+       "exceso": 1.0026961309833893,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 6,
+       "es": 0.0384468,
+       "exceso": 0.9237050782299328,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 7,
+       "es": 0.0355957,
+       "exceso": 0.7810488481004718,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 8,
+       "es": 0.0343779,
+       "exceso": 0.7201156093323973,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 9,
+       "es": 0.0314114,
+       "exceso": 0.5716852818521101,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 0,
+       "es": 0.024792,
+       "exceso": 0.24048025582041932,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 1,
+       "es": 0.0239392,
+       "exceso": 0.19780997661084943,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 2,
+       "es": 0.0265077,
+       "exceso": 0.3263261728465199,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 3,
+       "es": 0.0274997,
+       "exceso": 0.3759613944411415,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 4,
+       "es": 0.0264166,
+       "exceso": 0.32176793828273964,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 5,
+       "es": 0.0253807,
+       "exceso": 0.2699361579905337,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 6,
+       "es": 0.025408,
+       "exceso": 0.27130212729449865,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 7,
+       "es": 0.0207276,
+       "exceso": 0.03711594669826224,
+       "causa": "mandato contra l\u00edmite"
+      }
+     ],
+     "episodios_con_exceso": 3,
+     "causas": {
+      "mandato contra l\u00edmite": 27
+     }
+    },
+    "1.5": {
+     "excesos": [
+      {
+       "ventana": "2020-02-28",
+       "t": 0,
+       "es": 0.0195191,
+       "exceso": 0.3021973841768497,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 1,
+       "es": 0.0219178,
+       "exceso": 0.46222427401424016,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 2,
+       "es": 0.0222793,
+       "exceso": 0.4863413877325944,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 3,
+       "es": 0.0213753,
+       "exceso": 0.42603192493482855,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 4,
+       "es": 0.0200771,
+       "exceso": 0.33942380037281583,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 5,
+       "es": 0.0217842,
+       "exceso": 0.4533112826096146,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 6,
+       "es": 0.0257958,
+       "exceso": 0.7209411951754527,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 7,
+       "es": 0.0269149,
+       "exceso": 0.7956008409906956,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 8,
+       "es": 0.0325365,
+       "exceso": 1.1706403056631745,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 9,
+       "es": 0.0415294,
+       "exceso": 1.7705927038866576,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 0,
+       "es": 0.0488314,
+       "exceso": 2.25773838679516,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 1,
+       "es": 0.0509529,
+       "exceso": 2.3992721537481034,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 2,
+       "es": 0.0507645,
+       "exceso": 2.3867032347314003,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 3,
+       "es": 0.0436846,
+       "exceso": 1.9143747328930125,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 4,
+       "es": 0.0420241,
+       "exceso": 1.80359612340663,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 5,
+       "es": 0.0400255,
+       "exceso": 1.6702615079778522,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 6,
+       "es": 0.0384468,
+       "exceso": 1.5649401043065772,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 7,
+       "es": 0.0355957,
+       "exceso": 1.3747317974672955,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 8,
+       "es": 0.0343779,
+       "exceso": 1.2934874791098627,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 9,
+       "es": 0.0314114,
+       "exceso": 1.0955803758028133,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 0,
+       "es": 0.024792,
+       "exceso": 0.6539736744272255,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 1,
+       "es": 0.0239392,
+       "exceso": 0.5970799688144659,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 2,
+       "es": 0.0265077,
+       "exceso": 0.7684348971286932,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 3,
+       "es": 0.0274997,
+       "exceso": 0.8346151925881884,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 4,
+       "es": 0.0264166,
+       "exceso": 0.7623572510436529,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 5,
+       "es": 0.0253807,
+       "exceso": 0.6932482106540447,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 6,
+       "es": 0.025408,
+       "exceso": 0.6950695030593315,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 7,
+       "es": 0.0207276,
+       "exceso": 0.38282126226434965,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 8,
+       "es": 0.0176698,
+       "exceso": 0.1788231700707561,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-02",
+       "t": 7,
+       "es": 0.0167772,
+       "exceso": 0.11927424695871425,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-02",
+       "t": 8,
+       "es": 0.019435,
+       "exceso": 0.29658673614444697,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-02",
+       "t": 9,
+       "es": 0.0194184,
+       "exceso": 0.2954792836196205,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 0,
+       "es": 0.0157341,
+       "exceso": 0.04968486571496489,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 9,
+       "es": 0.0158187,
+       "exceso": 0.05532887075112747,
+       "causa": "mandato contra l\u00edmite"
+      }
+     ],
+     "episodios_con_exceso": 5,
+     "causas": {
+      "mandato contra l\u00edmite": 34
+     }
+    }
+   }
+  },
+  "robusta1|historico|2020": {
+   "episodios": 19,
+   "violaciones_mandato": 0,
+   "por_k": {
+    "2.0": {
+     "excesos": [
+      {
+       "ventana": "2020-02-28",
+       "t": 1,
+       "es": 0.0219178,
+       "exceso": 0.09666820551068023,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 2,
+       "es": 0.0222793,
+       "exceso": 0.1147560407994459,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 3,
+       "es": 0.0213753,
+       "exceso": 0.06952394370112147,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 4,
+       "es": 0.0200771,
+       "exceso": 0.004567850279611818,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 5,
+       "es": 0.0217842,
+       "exceso": 0.08998346195721107,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 6,
+       "es": 0.0257958,
+       "exceso": 0.2907058963815896,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 7,
+       "es": 0.0269149,
+       "exceso": 0.3467006307430218,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 8,
+       "es": 0.0325365,
+       "exceso": 0.6279802292473811,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 9,
+       "es": 0.0415294,
+       "exceso": 1.0779445279149935,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 0,
+       "es": 0.0488314,
+       "exceso": 1.4433037900963703,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 1,
+       "es": 0.0509529,
+       "exceso": 1.549454115311078,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 2,
+       "es": 0.0507645,
+       "exceso": 1.5400274260485505,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 3,
+       "es": 0.0436846,
+       "exceso": 1.1857810496697594,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 4,
+       "es": 0.0420241,
+       "exceso": 1.1026970925549726,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 5,
+       "es": 0.0400255,
+       "exceso": 1.0026961309833893,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 6,
+       "es": 0.0384468,
+       "exceso": 0.9237050782299328,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 7,
+       "es": 0.0355957,
+       "exceso": 0.7810488481004718,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 8,
+       "es": 0.0343779,
+       "exceso": 0.7201156093323973,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 9,
+       "es": 0.0314114,
+       "exceso": 0.5716852818521101,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 0,
+       "es": 0.024792,
+       "exceso": 0.24048025582041932,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 1,
+       "es": 0.0239392,
+       "exceso": 0.19780997661084943,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 2,
+       "es": 0.0265077,
+       "exceso": 0.3263261728465199,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 3,
+       "es": 0.0264467,
+       "exceso": 0.323274007002496,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 4,
+       "es": 0.0255589,
+       "exceso": 0.2788524850955352,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 5,
+       "es": 0.0246149,
+       "exceso": 0.23161896777162116,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 6,
+       "es": 0.0243699,
+       "exceso": 0.21936026888988525,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 7,
+       "es": 0.0207595,
+       "exceso": 0.03871207932817011,
+       "causa": "mandato contra l\u00edmite"
+      }
+     ],
+     "episodios_con_exceso": 3,
+     "causas": {
+      "mandato contra l\u00edmite": 27
+     }
+    },
+    "1.5": {
+     "excesos": [
+      {
+       "ventana": "2020-02-28",
+       "t": 0,
+       "es": 0.0195191,
+       "exceso": 0.3021973841768497,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 1,
+       "es": 0.0219178,
+       "exceso": 0.46222427401424016,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 2,
+       "es": 0.0222793,
+       "exceso": 0.4863413877325944,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 3,
+       "es": 0.0213753,
+       "exceso": 0.42603192493482855,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 4,
+       "es": 0.0200771,
+       "exceso": 0.33942380037281583,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 5,
+       "es": 0.0217842,
+       "exceso": 0.4533112826096146,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 6,
+       "es": 0.0257958,
+       "exceso": 0.7209411951754527,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 7,
+       "es": 0.0269149,
+       "exceso": 0.7956008409906956,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 8,
+       "es": 0.0325365,
+       "exceso": 1.1706403056631745,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 9,
+       "es": 0.0415294,
+       "exceso": 1.7705927038866576,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 0,
+       "es": 0.0488314,
+       "exceso": 2.25773838679516,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 1,
+       "es": 0.0509529,
+       "exceso": 2.3992721537481034,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 2,
+       "es": 0.0507645,
+       "exceso": 2.3867032347314003,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 3,
+       "es": 0.0436846,
+       "exceso": 1.9143747328930125,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 4,
+       "es": 0.0420241,
+       "exceso": 1.80359612340663,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 5,
+       "es": 0.0400255,
+       "exceso": 1.6702615079778522,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 6,
+       "es": 0.0384468,
+       "exceso": 1.5649401043065772,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 7,
+       "es": 0.0355957,
+       "exceso": 1.3747317974672955,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 8,
+       "es": 0.0343779,
+       "exceso": 1.2934874791098627,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 9,
+       "es": 0.0314114,
+       "exceso": 1.0955803758028133,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 0,
+       "es": 0.024792,
+       "exceso": 0.6539736744272255,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 1,
+       "es": 0.0239392,
+       "exceso": 0.5970799688144659,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 2,
+       "es": 0.0265077,
+       "exceso": 0.7684348971286932,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 3,
+       "es": 0.0264467,
+       "exceso": 0.7643653426699946,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 4,
+       "es": 0.0255589,
+       "exceso": 0.705136646794047,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 5,
+       "es": 0.0246149,
+       "exceso": 0.6421586236954948,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 6,
+       "es": 0.0243699,
+       "exceso": 0.62581369185318,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 7,
+       "es": 0.0207595,
+       "exceso": 0.38494943910422674,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 8,
+       "es": 0.0178559,
+       "exceso": 0.19123864687016368,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-02",
+       "t": 7,
+       "es": 0.0167772,
+       "exceso": 0.11927424695871425,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-02",
+       "t": 8,
+       "es": 0.019435,
+       "exceso": 0.29658673614444697,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-02",
+       "t": 9,
+       "es": 0.0185801,
+       "exceso": 0.23955293111589593,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 0,
+       "es": 0.0157341,
+       "exceso": 0.04968486571496489,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-08-27",
+       "t": 5,
+       "es": 0.0154171,
+       "exceso": 0.028536525331234852,
+       "causa": "mandato contra l\u00edmite"
+      }
+     ],
+     "episodios_con_exceso": 6,
+     "causas": {
+      "mandato contra l\u00edmite": 34
+     }
+    }
+   }
+  },
+  "d2|historico|2020": {
+   "episodios": 19,
+   "violaciones_mandato": 0,
+   "por_k": {
+    "2.0": {
+     "excesos": [
+      {
+       "ventana": "2020-02-28",
+       "t": 1,
+       "es": 0.0219178,
+       "exceso": 0.09666820551068023,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 2,
+       "es": 0.0222793,
+       "exceso": 0.1147560407994459,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 3,
+       "es": 0.0228005,
+       "exceso": 0.14083454633887826,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 4,
+       "es": 0.0219918,
+       "exceso": 0.10037083292802085,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 5,
+       "es": 0.0216743,
+       "exceso": 0.08448455988740355,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 6,
+       "es": 0.024838,
+       "exceso": 0.2427818890798472,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 7,
+       "es": 0.0258576,
+       "exceso": 0.29379809063012563,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 8,
+       "es": 0.0327891,
+       "exceso": 0.6406191979719791,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 9,
+       "es": 0.0401939,
+       "exceso": 1.0111221101331211,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 0,
+       "es": 0.0488314,
+       "exceso": 1.4433037900963703,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 1,
+       "es": 0.0509529,
+       "exceso": 1.549454115311078,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 2,
+       "es": 0.0507645,
+       "exceso": 1.5400274260485505,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 3,
+       "es": 0.0436846,
+       "exceso": 1.1857810496697594,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 4,
+       "es": 0.0420241,
+       "exceso": 1.1026970925549726,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 5,
+       "es": 0.0400255,
+       "exceso": 1.0026961309833893,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 6,
+       "es": 0.0384468,
+       "exceso": 0.9237050782299328,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 7,
+       "es": 0.0355957,
+       "exceso": 0.7810488481004718,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 8,
+       "es": 0.0343779,
+       "exceso": 0.7201156093323973,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 9,
+       "es": 0.0314114,
+       "exceso": 0.5716852818521101,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 0,
+       "es": 0.024792,
+       "exceso": 0.24048025582041932,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 1,
+       "es": 0.0237589,
+       "exceso": 0.18878857494400436,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 2,
+       "es": 0.0255905,
+       "exceso": 0.280433607073751,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 3,
+       "es": 0.0264467,
+       "exceso": 0.323274007002496,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 4,
+       "es": 0.0255589,
+       "exceso": 0.2788524850955352,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 5,
+       "es": 0.0239022,
+       "exceso": 0.195958662902179,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 6,
+       "es": 0.0236065,
+       "exceso": 0.18116316388450815,
+       "causa": "mandato contra l\u00edmite"
+      }
+     ],
+     "episodios_con_exceso": 3,
+     "causas": {
+      "mandato contra l\u00edmite": 26
+     }
+    },
+    "1.5": {
+     "excesos": [
+      {
+       "ventana": "2020-02-28",
+       "t": 0,
+       "es": 0.0195191,
+       "exceso": 0.3021973841768497,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 1,
+       "es": 0.0219178,
+       "exceso": 0.46222427401424016,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 2,
+       "es": 0.0222793,
+       "exceso": 0.4863413877325944,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 3,
+       "es": 0.0228005,
+       "exceso": 0.5211127284518375,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 4,
+       "es": 0.0219918,
+       "exceso": 0.4671611105706943,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 5,
+       "es": 0.0216743,
+       "exceso": 0.4459794131832049,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 6,
+       "es": 0.024838,
+       "exceso": 0.6570425187731295,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 7,
+       "es": 0.0258576,
+       "exceso": 0.7250641208401674,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 8,
+       "es": 0.0327891,
+       "exceso": 1.1874922639626386,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 9,
+       "es": 0.0401939,
+       "exceso": 1.6814961468441614,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 0,
+       "es": 0.0488314,
+       "exceso": 2.25773838679516,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 1,
+       "es": 0.0509529,
+       "exceso": 2.3992721537481034,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 2,
+       "es": 0.0507645,
+       "exceso": 2.3867032347314003,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 3,
+       "es": 0.0436846,
+       "exceso": 1.9143747328930125,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 4,
+       "es": 0.0420241,
+       "exceso": 1.80359612340663,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 5,
+       "es": 0.0400255,
+       "exceso": 1.6702615079778522,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 6,
+       "es": 0.0384468,
+       "exceso": 1.5649401043065772,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 7,
+       "es": 0.0355957,
+       "exceso": 1.3747317974672955,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 8,
+       "es": 0.0343779,
+       "exceso": 1.2934874791098627,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 9,
+       "es": 0.0314114,
+       "exceso": 1.0955803758028133,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 0,
+       "es": 0.024792,
+       "exceso": 0.6539736744272255,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 1,
+       "es": 0.0237589,
+       "exceso": 0.5850514332586725,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 2,
+       "es": 0.0255905,
+       "exceso": 0.7072448094316679,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 3,
+       "es": 0.0264467,
+       "exceso": 0.7643653426699946,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 4,
+       "es": 0.0255589,
+       "exceso": 0.705136646794047,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 5,
+       "es": 0.0239022,
+       "exceso": 0.5946115505362386,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 6,
+       "es": 0.0236065,
+       "exceso": 0.5748842185126772,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 7,
+       "es": 0.0197415,
+       "exceso": 0.3170345794492202,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 8,
+       "es": 0.0173311,
+       "exceso": 0.15622713572384983,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 9,
+       "es": 0.0156897,
+       "exceso": 0.0467227637810923,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-02",
+       "t": 7,
+       "es": 0.0167772,
+       "exceso": 0.11927424695871425,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-02",
+       "t": 8,
+       "es": 0.0186435,
+       "exceso": 0.2437825991926419,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-02",
+       "t": 9,
+       "es": 0.0178903,
+       "exceso": 0.19353360872883973,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 0,
+       "es": 0.0157852,
+       "exceso": 0.05309395149921903,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-08-27",
+       "t": 4,
+       "es": 0.0154298,
+       "exceso": 0.029383793226734678,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-08-27",
+       "t": 5,
+       "es": 0.0154171,
+       "exceso": 0.028536525331234852,
+       "causa": "mandato contra l\u00edmite"
+      }
+     ],
+     "episodios_con_exceso": 6,
+     "causas": {
+      "mandato contra l\u00edmite": 36
+     }
+    }
+   }
+  },
+  "estatica|adversarial|2020": {
+   "episodios": 19,
+   "violaciones_mandato": 0,
+   "por_k": {
+    "2.0": {
+     "excesos": [
+      {
+       "ventana": "2020-01-06",
+       "t": 9,
+       "es": 0.0274037,
+       "exceso": 0.3711579858997265,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 1,
+       "es": 0.0323202,
+       "exceso": 0.6171575493775052,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 2,
+       "es": 0.027449,
+       "exceso": 0.3734245943052068,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 3,
+       "es": 0.0252039,
+       "exceso": 0.26108988059342786,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 4,
+       "es": 0.0290425,
+       "exceso": 0.45315617254213136,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 5,
+       "es": 0.0266328,
+       "exceso": 0.3325856146020516,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 6,
+       "es": 0.0343695,
+       "exceso": 0.719695311085023,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 7,
+       "es": 0.0248665,
+       "exceso": 0.24420790099057976,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 8,
+       "es": 0.0257212,
+       "exceso": 0.28697324766086507,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 9,
+       "es": 0.023533,
+       "exceso": 0.17748555421998713,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 0,
+       "es": 0.0454527,
+       "exceso": 1.274248827191383,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 1,
+       "es": 0.0475388,
+       "exceso": 1.378627895506443,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 2,
+       "es": 0.0481832,
+       "exceso": 1.4108707753406913,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 3,
+       "es": 0.0497992,
+       "exceso": 1.4917281524545105,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 4,
+       "es": 0.0417889,
+       "exceso": 1.0909287416285056,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 5,
+       "es": 0.0402133,
+       "exceso": 1.0120927989425326,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 6,
+       "es": 0.0405907,
+       "exceso": 1.0309761987709698,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 7,
+       "es": 0.0438148,
+       "exceso": 1.1922956725040539,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 8,
+       "es": 0.049587,
+       "exceso": 1.4811106181577576,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 9,
+       "es": 0.0627554,
+       "exceso": 2.139998170624102,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 0,
+       "es": 0.0247899,
+       "exceso": 0.2403751812585757,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 1,
+       "es": 0.0426848,
+       "exceso": 1.1357555511311483,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 2,
+       "es": 0.0387382,
+       "exceso": 0.9382854245733527,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 3,
+       "es": 0.0629354,
+       "exceso": 2.1490045616392552,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 4,
+       "es": 0.0730687,
+       "exceso": 2.656029350938426,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 5,
+       "es": 0.0742914,
+       "exceso": 2.717207763684135,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 6,
+       "es": 0.0705388,
+       "exceso": 2.5294445252204496,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 7,
+       "es": 0.0738243,
+       "exceso": 2.693836178999813,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 8,
+       "es": 0.0799882,
+       "exceso": 3.0022500322126024,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 9,
+       "es": 0.083389,
+       "exceso": 3.172410779792229,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 1,
+       "es": 0.0225783,
+       "exceso": 0.12971665698572798,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 2,
+       "es": 0.0251111,
+       "exceso": 0.25644658567005996,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 3,
+       "es": 0.039237,
+       "exceso": 0.9632431347864547,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 4,
+       "es": 0.0376901,
+       "exceso": 0.8858432111123418,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 5,
+       "es": 0.0364966,
+       "exceso": 0.8261258351313128,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 6,
+       "es": 0.0324172,
+       "exceso": 0.6220109934245601,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 7,
+       "es": 0.0287638,
+       "exceso": 0.43921127712033603,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 8,
+       "es": 0.0429173,
+       "exceso": 1.1473888061923878,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 9,
+       "es": 0.053287,
+       "exceso": 1.6662419890247935,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-05-13",
+       "t": 2,
+       "es": 0.0317557,
+       "exceso": 0.5889125064438723,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-05-13",
+       "t": 3,
+       "es": 0.0287583,
+       "exceso": 0.43893608183931754,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-05-13",
+       "t": 4,
+       "es": 0.0230063,
+       "exceso": 0.1511318533995365,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-05-13",
+       "t": 5,
+       "es": 0.0204965,
+       "exceso": 0.025552741344918584,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-05-13",
+       "t": 6,
+       "es": 0.0313797,
+       "exceso": 0.5700991563233306,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-05-13",
+       "t": 7,
+       "es": 0.030002,
+       "exceso": 0.5011652402034614,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-05-13",
+       "t": 8,
+       "es": 0.0383529,
+       "exceso": 0.9190067442503613,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-05-13",
+       "t": 9,
+       "es": 0.0379518,
+       "exceso": 0.8989375029382618,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-02",
+       "t": 0,
+       "es": 0.0218772,
+       "exceso": 0.09463676398170673,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-02",
+       "t": 1,
+       "es": 0.020931,
+       "exceso": 0.047293168545385456,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-02",
+       "t": 2,
+       "es": 0.0277135,
+       "exceso": 0.3866589855469178,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-02",
+       "t": 3,
+       "es": 0.0299404,
+       "exceso": 0.4980830530560534,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-02",
+       "t": 4,
+       "es": 0.0277674,
+       "exceso": 0.38935589930089987,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-02",
+       "t": 5,
+       "es": 0.0219784,
+       "exceso": 0.0997003571524484,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-02",
+       "t": 6,
+       "es": 0.0222836,
+       "exceso": 0.11497119347369678,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 1,
+       "es": 0.0217502,
+       "exceso": 0.08828225476545981,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 2,
+       "es": 0.0220923,
+       "exceso": 0.10539940124481473,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 4,
+       "es": 0.0233557,
+       "exceso": 0.16861425907006145,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 5,
+       "es": 0.0468803,
+       "exceso": 1.3456795150426748,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 6,
+       "es": 0.0450995,
+       "exceso": 1.2565762865994272,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 7,
+       "es": 0.0588741,
+       "exceso": 1.9457953625845814,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 8,
+       "es": 0.0528636,
+       "exceso": 1.6450569559369277,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 9,
+       "es": 0.0447125,
+       "exceso": 1.2372125459168481,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-07-27",
+       "t": 6,
+       "es": 0.0210944,
+       "exceso": 0.05546897016691865,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-07-27",
+       "t": 7,
+       "es": 0.0211482,
+       "exceso": 0.05816088037033662,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-07-27",
+       "t": 8,
+       "es": 0.0203559,
+       "exceso": 0.01851774925197125,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-08-12",
+       "t": 3,
+       "es": 0.0230569,
+       "exceso": 0.15366364998490734,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-08-12",
+       "t": 4,
+       "es": 0.0226533,
+       "exceso": 0.13346931990870847,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-08-12",
+       "t": 5,
+       "es": 0.021177,
+       "exceso": 0.05960190293276124,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-08-12",
+       "t": 6,
+       "es": 0.0245758,
+       "exceso": 0.22966257950110736,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-08-12",
+       "t": 7,
+       "es": 0.024106,
+       "exceso": 0.20615589895155795,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-08-12",
+       "t": 8,
+       "es": 0.0264876,
+       "exceso": 0.3253204591831613,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-09-14",
+       "t": 6,
+       "es": 0.0359817,
+       "exceso": 0.800362553277411,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-09-14",
+       "t": 7,
+       "es": 0.0334014,
+       "exceso": 0.6712559380751915,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-09-14",
+       "t": 8,
+       "es": 0.0336032,
+       "exceso": 0.6813531031132909,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-09-14",
+       "t": 9,
+       "es": 0.0294808,
+       "exceso": 0.4750867346640293,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-10-05",
+       "t": 7,
+       "es": 0.0271578,
+       "exceso": 0.3588542550629146,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-10-05",
+       "t": 8,
+       "es": 0.0241975,
+       "exceso": 0.21073414771759413,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-10-05",
+       "t": 9,
+       "es": 0.0234777,
+       "exceso": 0.1747185907581097,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-11-09",
+       "t": 1,
+       "es": 0.0208962,
+       "exceso": 0.04555193294912252,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-11-09",
+       "t": 6,
+       "es": 0.0256778,
+       "exceso": 0.2848017067161004,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-11-09",
+       "t": 7,
+       "es": 0.023426,
+       "exceso": 0.1721317551165351,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-11-09",
+       "t": 8,
+       "es": 0.0241732,
+       "exceso": 0.20951828493054836,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-11-09",
+       "t": 9,
+       "es": 0.0276446,
+       "exceso": 0.3832115392083397,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-11-27",
+       "t": 5,
+       "es": 0.0225381,
+       "exceso": 0.12770522965901043,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-11-27",
+       "t": 6,
+       "es": 0.0211104,
+       "exceso": 0.05626953825715475,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-11-27",
+       "t": 7,
+       "es": 0.0232323,
+       "exceso": 0.1624398776741176,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-11-27",
+       "t": 8,
+       "es": 0.0226667,
+       "exceso": 0.13413979568428114,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-11-27",
+       "t": 9,
+       "es": 0.0264495,
+       "exceso": 0.32341410641828716,
+       "causa": "mandato contra l\u00edmite"
+      }
+     ],
+     "episodios_con_exceso": 14,
+     "causas": {
+      "mandato contra l\u00edmite": 88
+     }
+    },
+    "1.5": {
+     "excesos": [
+      {
+       "ventana": "2020-01-06",
+       "t": 6,
+       "es": 0.0160722,
+       "exceso": 0.07224087165735926,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-01-06",
+       "t": 8,
+       "es": 0.018764,
+       "exceso": 0.25182163709876004,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-01-06",
+       "t": 9,
+       "es": 0.0274037,
+       "exceso": 0.8282106478663018,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-01-23",
+       "t": 4,
+       "es": 0.0163192,
+       "exceso": 0.08871923151471339,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-01-23",
+       "t": 5,
+       "es": 0.0158244,
+       "exceso": 0.05570914059398935,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-01-23",
+       "t": 6,
+       "es": 0.0150991,
+       "exceso": 0.007321470939985586,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 0,
+       "es": 0.0188192,
+       "exceso": 0.25550425031384494,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 1,
+       "es": 0.0323202,
+       "exceso": 1.1562100658366736,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 2,
+       "es": 0.027449,
+       "exceso": 0.8312327924069423,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 3,
+       "es": 0.0252039,
+       "exceso": 0.6814531741245704,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 4,
+       "es": 0.0290425,
+       "exceso": 0.9375415633895083,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 5,
+       "es": 0.0266328,
+       "exceso": 0.7767808194694019,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 6,
+       "es": 0.0343695,
+       "exceso": 1.2929270814466975,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 7,
+       "es": 0.0248665,
+       "exceso": 0.6589438679874395,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 8,
+       "es": 0.0257212,
+       "exceso": 0.7159643302144865,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 9,
+       "es": 0.023533,
+       "exceso": 0.5699807389599829,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 0,
+       "es": 0.0454527,
+       "exceso": 2.0323317695885104,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 1,
+       "es": 0.0475388,
+       "exceso": 2.1715038606752577,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 2,
+       "es": 0.0481832,
+       "exceso": 2.214494367120922,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 3,
+       "es": 0.0497992,
+       "exceso": 2.3223042032726804,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 4,
+       "es": 0.0417889,
+       "exceso": 1.7879049888380072,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 5,
+       "es": 0.0402133,
+       "exceso": 1.682790398590043,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 6,
+       "es": 0.0405907,
+       "exceso": 1.7079682650279597,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 7,
+       "es": 0.0438148,
+       "exceso": 1.9230608966720717,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 8,
+       "es": 0.049587,
+       "exceso": 2.3081474908770097,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 9,
+       "es": 0.0627554,
+       "exceso": 3.1866642274988024,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 0,
+       "es": 0.0247899,
+       "exceso": 0.6538335750114341,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 1,
+       "es": 0.0426848,
+       "exceso": 1.8476740681748645,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 2,
+       "es": 0.0387382,
+       "exceso": 1.5843805660978036,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 3,
+       "es": 0.0629354,
+       "exceso": 3.1986727488523394,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 4,
+       "es": 0.0730687,
+       "exceso": 3.8747058012512348,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 5,
+       "es": 0.0742914,
+       "exceso": 3.9562770182455136,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 6,
+       "es": 0.0705388,
+       "exceso": 3.7059260336272652,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 7,
+       "es": 0.0738243,
+       "exceso": 3.925114905333084,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 8,
+       "es": 0.0799882,
+       "exceso": 4.33633337628347,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 9,
+       "es": 0.083389,
+       "exceso": 4.563214373056305,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 1,
+       "es": 0.0225783,
+       "exceso": 0.5062888759809705,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 2,
+       "es": 0.0251111,
+       "exceso": 0.6752621142267465,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 3,
+       "es": 0.039237,
+       "exceso": 1.6176575130486062,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 4,
+       "es": 0.0376901,
+       "exceso": 1.5144576148164557,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 5,
+       "es": 0.0364966,
+       "exceso": 1.4348344468417502,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 6,
+       "es": 0.0324172,
+       "exceso": 1.1626813245660799,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 7,
+       "es": 0.0287638,
+       "exceso": 0.9189483694937812,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 8,
+       "es": 0.0429173,
+       "exceso": 1.8631850749231833,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 9,
+       "es": 0.053287,
+       "exceso": 2.5549893186997243,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-05-13",
+       "t": 1,
+       "es": 0.0183941,
+       "exceso": 0.22714412571724063,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-05-13",
+       "t": 2,
+       "es": 0.0317557,
+       "exceso": 1.1185500085918294,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-05-13",
+       "t": 3,
+       "es": 0.0287583,
+       "exceso": 0.9185814424524232,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-05-13",
+       "t": 4,
+       "es": 0.0230063,
+       "exceso": 0.534842471199382,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-05-13",
+       "t": 5,
+       "es": 0.0204965,
+       "exceso": 0.36740365512655804,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-05-13",
+       "t": 6,
+       "es": 0.0313797,
+       "exceso": 1.0934655417644406,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-05-13",
+       "t": 7,
+       "es": 0.030002,
+       "exceso": 1.0015536536046152,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-05-13",
+       "t": 8,
+       "es": 0.0383529,
+       "exceso": 1.5586756590004813,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-05-13",
+       "t": 9,
+       "es": 0.0379518,
+       "exceso": 1.5319166705843488,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-02",
+       "t": 0,
+       "es": 0.0218772,
+       "exceso": 0.45951568530894216,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-02",
+       "t": 1,
+       "es": 0.020931,
+       "exceso": 0.3963908913938472,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-02",
+       "t": 2,
+       "es": 0.0277135,
+       "exceso": 0.8488786473958903,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-02",
+       "t": 3,
+       "es": 0.0299404,
+       "exceso": 0.9974440707414045,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-02",
+       "t": 4,
+       "es": 0.0277674,
+       "exceso": 0.8524745324011997,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-02",
+       "t": 5,
+       "es": 0.0219784,
+       "exceso": 0.466267142869931,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-02",
+       "t": 6,
+       "es": 0.0222836,
+       "exceso": 0.48662825796492903,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-02",
+       "t": 7,
+       "es": 0.0170882,
+       "exceso": 0.14002230329732646,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-02",
+       "t": 8,
+       "es": 0.0150604,
+       "exceso": 0.004739638848974881,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 0,
+       "es": 0.0191545,
+       "exceso": 0.2778734570351844,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 1,
+       "es": 0.0217502,
+       "exceso": 0.45104300635394634,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 2,
+       "es": 0.0220923,
+       "exceso": 0.4738658683264194,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 3,
+       "es": 0.0179011,
+       "exceso": 0.19425412001005182,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 4,
+       "es": 0.0233557,
+       "exceso": 0.5581523454267485,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 5,
+       "es": 0.0468803,
+       "exceso": 2.1275726867235663,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 6,
+       "es": 0.0450995,
+       "exceso": 2.008768382132569,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 7,
+       "es": 0.0588741,
+       "exceso": 2.9277271501127746,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 8,
+       "es": 0.0528636,
+       "exceso": 2.526742607915903,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 9,
+       "es": 0.0447125,
+       "exceso": 1.9829500612224638,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-07-07",
+       "t": 3,
+       "es": 0.0155551,
+       "exceso": 0.03774305836894709,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-07-07",
+       "t": 7,
+       "es": 0.0186209,
+       "exceso": 0.2422748626226976,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-07-07",
+       "t": 8,
+       "es": 0.0156188,
+       "exceso": 0.041992740647949,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-07-27",
+       "t": 6,
+       "es": 0.0210944,
+       "exceso": 0.4072919602225582,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-07-27",
+       "t": 7,
+       "es": 0.0211482,
+       "exceso": 0.4108811738271154,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-07-27",
+       "t": 8,
+       "es": 0.0203559,
+       "exceso": 0.3580236656692948,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-07-27",
+       "t": 9,
+       "es": 0.0191843,
+       "exceso": 0.2798615344592701,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-08-12",
+       "t": 2,
+       "es": 0.0187472,
+       "exceso": 0.2507008417724297,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-08-12",
+       "t": 3,
+       "es": 0.0230569,
+       "exceso": 0.5382181999798765,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-08-12",
+       "t": 4,
+       "es": 0.0226533,
+       "exceso": 0.5112924265449448,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-08-12",
+       "t": 5,
+       "es": 0.021177,
+       "exceso": 0.41280253724368166,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-08-12",
+       "t": 6,
+       "es": 0.0245758,
+       "exceso": 0.6395501060014765,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-08-12",
+       "t": 7,
+       "es": 0.024106,
+       "exceso": 0.6082078652687437,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-08-12",
+       "t": 8,
+       "es": 0.0264876,
+       "exceso": 0.7670939455775483,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-08-12",
+       "t": 9,
+       "es": 0.0190865,
+       "exceso": 0.27333690452384785,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-08-27",
+       "t": 1,
+       "es": 0.0160818,
+       "exceso": 0.07288132612954801,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-09-14",
+       "t": 5,
+       "es": 0.0189567,
+       "exceso": 0.2646774263477971,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-09-14",
+       "t": 6,
+       "es": 0.0359817,
+       "exceso": 1.400483404369881,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-09-14",
+       "t": 7,
+       "es": 0.0334014,
+       "exceso": 1.2283412507669218,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-09-14",
+       "t": 8,
+       "es": 0.0336032,
+       "exceso": 1.2418041374843876,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-09-14",
+       "t": 9,
+       "es": 0.0294808,
+       "exceso": 0.9667823128853723,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-10-05",
+       "t": 4,
+       "es": 0.0152766,
+       "exceso": 0.01916320727472387,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-10-05",
+       "t": 5,
+       "es": 0.0154305,
+       "exceso": 0.029430493031998406,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-10-05",
+       "t": 6,
+       "es": 0.0184637,
+       "exceso": 0.2317874206406083,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-10-05",
+       "t": 7,
+       "es": 0.0271578,
+       "exceso": 0.8118056734172194,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-10-05",
+       "t": 8,
+       "es": 0.0241975,
+       "exceso": 0.614312196956792,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-10-05",
+       "t": 9,
+       "es": 0.0234777,
+       "exceso": 0.5662914543441462,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-11-09",
+       "t": 1,
+       "es": 0.0208962,
+       "exceso": 0.39406924393216314,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-11-09",
+       "t": 2,
+       "es": 0.0189447,
+       "exceso": 0.263876858257561,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-11-09",
+       "t": 3,
+       "es": 0.0189474,
+       "exceso": 0.2640569860778643,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-11-09",
+       "t": 4,
+       "es": 0.0188834,
+       "exceso": 0.2597872895966067,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-11-09",
+       "t": 5,
+       "es": 0.018472,
+       "exceso": 0.23234114690302143,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-11-09",
+       "t": 6,
+       "es": 0.0256778,
+       "exceso": 0.7130689422881338,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-11-09",
+       "t": 7,
+       "es": 0.023426,
+       "exceso": 0.5628423401553799,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-11-09",
+       "t": 8,
+       "es": 0.0241732,
+       "exceso": 0.6126910465740645,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-11-09",
+       "t": 9,
+       "es": 0.0276446,
+       "exceso": 0.8442820522777861,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-11-27",
+       "t": 4,
+       "es": 0.0179025,
+       "exceso": 0.19434751962057928,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-11-27",
+       "t": 5,
+       "es": 0.0225381,
+       "exceso": 0.5036069728786805,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-11-27",
+       "t": 6,
+       "es": 0.0211104,
+       "exceso": 0.4083593843428728,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-11-27",
+       "t": 7,
+       "es": 0.0232323,
+       "exceso": 0.5499198368988234,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-11-27",
+       "t": 8,
+       "es": 0.0226667,
+       "exceso": 0.5121863942457081,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-11-27",
+       "t": 9,
+       "es": 0.0264495,
+       "exceso": 0.7645521418910495,
+       "causa": "mandato contra l\u00edmite"
+      }
+     ],
+     "episodios_con_exceso": 17,
+     "causas": {
+      "mandato contra l\u00edmite": 115
+     }
+    }
+   }
+  },
+  "robusta1|adversarial|2020": {
+   "episodios": 19,
+   "violaciones_mandato": 0,
+   "por_k": {
+    "2.0": {
+     "excesos": [
+      {
+       "ventana": "2020-01-06",
+       "t": 9,
+       "es": 0.0208694,
+       "exceso": 0.04421098139797741,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 1,
+       "es": 0.0278744,
+       "exceso": 0.3947096984043519,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 2,
+       "es": 0.023497,
+       "exceso": 0.17568427601695658,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 6,
+       "es": 0.0209949,
+       "exceso": 0.05049043735576464,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 0,
+       "es": 0.0454527,
+       "exceso": 1.274248827191383,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 1,
+       "es": 0.0475388,
+       "exceso": 1.378627895506443,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 2,
+       "es": 0.0481832,
+       "exceso": 1.4108707753406913,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 3,
+       "es": 0.0497992,
+       "exceso": 1.4917281524545105,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 4,
+       "es": 0.0417889,
+       "exceso": 1.0909287416285056,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 5,
+       "es": 0.0402133,
+       "exceso": 1.0120927989425326,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 6,
+       "es": 0.0405907,
+       "exceso": 1.0309761987709698,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 7,
+       "es": 0.0438148,
+       "exceso": 1.1922956725040539,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 8,
+       "es": 0.049587,
+       "exceso": 1.4811106181577576,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 9,
+       "es": 0.0547777,
+       "exceso": 1.7408299172819528,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 0,
+       "es": 0.0247899,
+       "exceso": 0.2403751812585757,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 1,
+       "es": 0.0426848,
+       "exceso": 1.1357555511311483,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 2,
+       "es": 0.0349485,
+       "exceso": 0.7486658688504324,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 3,
+       "es": 0.0477165,
+       "exceso": 1.387519204858625,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 4,
+       "es": 0.0546786,
+       "exceso": 1.7358713986730545,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 5,
+       "es": 0.0483462,
+       "exceso": 1.419026562759969,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 6,
+       "es": 0.0356733,
+       "exceso": 0.7849316033381153,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 7,
+       "es": 0.0339431,
+       "exceso": 0.6983601714802381,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 8,
+       "es": 0.0369152,
+       "exceso": 0.8470706977921079,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 9,
+       "es": 0.03961,
+       "exceso": 0.9819063783900774,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 1,
+       "es": 0.0225783,
+       "exceso": 0.12971665698572798,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 2,
+       "es": 0.0205808,
+       "exceso": 0.029770734470348614,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 3,
+       "es": 0.0255938,
+       "exceso": 0.2805987242423622,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 4,
+       "es": 0.0220358,
+       "exceso": 0.10257239517616945,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 5,
+       "es": 0.0220205,
+       "exceso": 0.10180685193988137,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 6,
+       "es": 0.021178,
+       "exceso": 0.05965193843840089,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 7,
+       "es": 0.0200208,
+       "exceso": 0.0017508513120945146,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 8,
+       "es": 0.0285982,
+       "exceso": 0.43092539738639535,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 9,
+       "es": 0.0292572,
+       "exceso": 0.46389879560298364,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-05-13",
+       "t": 2,
+       "es": 0.0265109,
+       "exceso": 0.32648628646456723,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-05-13",
+       "t": 3,
+       "es": 0.0218955,
+       "exceso": 0.09555241373491397,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-05-13",
+       "t": 6,
+       "es": 0.0248319,
+       "exceso": 0.2424766724954448,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-05-13",
+       "t": 7,
+       "es": 0.0245387,
+       "exceso": 0.22780626224187328,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-05-13",
+       "t": 8,
+       "es": 0.0317727,
+       "exceso": 0.589763110039748,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-05-13",
+       "t": 9,
+       "es": 0.0267868,
+       "exceso": 0.3402910824705714,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-02",
+       "t": 0,
+       "es": 0.0218772,
+       "exceso": 0.09463676398170673,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 1,
+       "es": 0.0217502,
+       "exceso": 0.08828225476545981,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 2,
+       "es": 0.0220923,
+       "exceso": 0.10539940124481473,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 4,
+       "es": 0.0233557,
+       "exceso": 0.16861425907006145,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 5,
+       "es": 0.0398368,
+       "exceso": 0.9932544310691704,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 6,
+       "es": 0.0320591,
+       "exceso": 0.6040932788549693,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 7,
+       "es": 0.037908,
+       "exceso": 0.896745947791241,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 8,
+       "es": 0.0325757,
+       "exceso": 0.6299416210684587,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 9,
+       "es": 0.0279602,
+       "exceso": 0.3990027447882416,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-08-12",
+       "t": 5,
+       "es": 0.0204114,
+       "exceso": 0.02129471981497666,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-08-12",
+       "t": 6,
+       "es": 0.0216811,
+       "exceso": 0.08482480132575376,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-08-12",
+       "t": 8,
+       "es": 0.0202617,
+       "exceso": 0.013804404620707755,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-09-14",
+       "t": 6,
+       "es": 0.0207827,
+       "exceso": 0.039872903059012144,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-10-05",
+       "t": 7,
+       "es": 0.0210636,
+       "exceso": 0.05392787659321474,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-11-09",
+       "t": 1,
+       "es": 0.0208962,
+       "exceso": 0.04555193294912252,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-11-09",
+       "t": 6,
+       "es": 0.0207945,
+       "exceso": 0.04046332202556102,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-11-09",
+       "t": 9,
+       "es": 0.02046,
+       "exceso": 0.023726445389067985,
+       "causa": "mandato contra l\u00edmite"
+      }
+     ],
+     "episodios_con_exceso": 12,
+     "causas": {
+      "mandato contra l\u00edmite": 56
+     }
+    },
+    "1.5": {
+     "excesos": [
+      {
+       "ventana": "2020-01-06",
+       "t": 8,
+       "es": 0.015945,
+       "exceso": 0.06375484990085956,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-01-06",
+       "t": 9,
+       "es": 0.0208694,
+       "exceso": 0.3922813085306365,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 0,
+       "es": 0.0188192,
+       "exceso": 0.25550425031384494,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 1,
+       "es": 0.0278744,
+       "exceso": 0.8596129312058025,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 2,
+       "es": 0.023497,
+       "exceso": 0.5675790346892755,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 3,
+       "es": 0.0193403,
+       "exceso": 0.2902689196323358,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 4,
+       "es": 0.0188367,
+       "exceso": 0.2566717454454388,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 5,
+       "es": 0.017566,
+       "exceso": 0.17189825609021625,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 6,
+       "es": 0.0209949,
+       "exceso": 0.4006539164743528,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 7,
+       "es": 0.0173948,
+       "exceso": 0.16047681800285174,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 8,
+       "es": 0.0164335,
+       "exceso": 0.09634464257420983,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 9,
+       "es": 0.0158969,
+       "exceso": 0.06054590613916422,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 0,
+       "es": 0.0454527,
+       "exceso": 2.0323317695885104,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 1,
+       "es": 0.0475388,
+       "exceso": 2.1715038606752577,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 2,
+       "es": 0.0481832,
+       "exceso": 2.214494367120922,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 3,
+       "es": 0.0497992,
+       "exceso": 2.3223042032726804,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 4,
+       "es": 0.0417889,
+       "exceso": 1.7879049888380072,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 5,
+       "es": 0.0402133,
+       "exceso": 1.682790398590043,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 6,
+       "es": 0.0405907,
+       "exceso": 1.7079682650279597,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 7,
+       "es": 0.0438148,
+       "exceso": 1.9230608966720717,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 8,
+       "es": 0.049587,
+       "exceso": 2.3081474908770097,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 9,
+       "es": 0.0547777,
+       "exceso": 2.6544398897092703,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 0,
+       "es": 0.0247899,
+       "exceso": 0.6538335750114341,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 1,
+       "es": 0.0426848,
+       "exceso": 1.8476740681748645,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 2,
+       "es": 0.0349485,
+       "exceso": 1.3315544918005764,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 3,
+       "es": 0.0477165,
+       "exceso": 2.1833589398115,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 4,
+       "es": 0.0546786,
+       "exceso": 2.647828531564073,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 5,
+       "es": 0.0483462,
+       "exceso": 2.225368750346625,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 6,
+       "es": 0.0356733,
+       "exceso": 1.3799088044508205,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 7,
+       "es": 0.0339431,
+       "exceso": 1.2644802286403176,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 8,
+       "es": 0.0369152,
+       "exceso": 1.4627609303894773,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 9,
+       "es": 0.03961,
+       "exceso": 1.6425418378534364,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 1,
+       "es": 0.0225783,
+       "exceso": 0.5062888759809705,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 2,
+       "es": 0.0205808,
+       "exceso": 0.37302764596046467,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 3,
+       "es": 0.0255938,
+       "exceso": 0.7074649656564829,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 4,
+       "es": 0.0220358,
+       "exceso": 0.47009652690155934,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 5,
+       "es": 0.0220205,
+       "exceso": 0.4690758025865083,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 6,
+       "es": 0.021178,
+       "exceso": 0.4128692512512011,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 7,
+       "es": 0.0200208,
+       "exceso": 0.3356678017494592,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 8,
+       "es": 0.0285982,
+       "exceso": 0.907900529848527,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 9,
+       "es": 0.0292572,
+       "exceso": 0.951865060803978,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-05-13",
+       "t": 1,
+       "es": 0.0183941,
+       "exceso": 0.22714412571724063,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-05-13",
+       "t": 2,
+       "es": 0.0265109,
+       "exceso": 0.7686483819527563,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-05-13",
+       "t": 3,
+       "es": 0.0218955,
+       "exceso": 0.4607365516465518,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-05-13",
+       "t": 4,
+       "es": 0.0195676,
+       "exceso": 0.30543301354155283,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-05-13",
+       "t": 5,
+       "es": 0.0185308,
+       "exceso": 0.23626393054517703,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-05-13",
+       "t": 6,
+       "es": 0.0248319,
+       "exceso": 0.6566355633272596,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-05-13",
+       "t": 7,
+       "es": 0.0245387,
+       "exceso": 0.6370750163224974,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-05-13",
+       "t": 8,
+       "es": 0.0317727,
+       "exceso": 1.1196841467196639,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-05-13",
+       "t": 9,
+       "es": 0.0267868,
+       "exceso": 0.7870547766274283,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-02",
+       "t": 0,
+       "es": 0.0218772,
+       "exceso": 0.45951568530894216,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-02",
+       "t": 1,
+       "es": 0.0183947,
+       "exceso": 0.2271841541217523,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-02",
+       "t": 2,
+       "es": 0.018645,
+       "exceso": 0.24388267020392118,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-02",
+       "t": 3,
+       "es": 0.0174014,
+       "exceso": 0.16091713045248146,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 0,
+       "es": 0.0191545,
+       "exceso": 0.2778734570351844,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 1,
+       "es": 0.0217502,
+       "exceso": 0.45104300635394634,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 2,
+       "es": 0.0220923,
+       "exceso": 0.4738658683264194,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 3,
+       "es": 0.0179011,
+       "exceso": 0.19425412001005182,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 4,
+       "es": 0.0233557,
+       "exceso": 0.5581523454267485,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 5,
+       "es": 0.0398368,
+       "exceso": 1.6576725747588936,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 6,
+       "es": 0.0320591,
+       "exceso": 1.1387910384732924,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 7,
+       "es": 0.037908,
+       "exceso": 1.5289945970549876,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 8,
+       "es": 0.0325757,
+       "exceso": 1.1732554947579446,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 9,
+       "es": 0.0279602,
+       "exceso": 0.8653369930509887,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-07-07",
+       "t": 7,
+       "es": 0.0162905,
+       "exceso": 0.08680453949889944,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-07-27",
+       "t": 6,
+       "es": 0.0150806,
+       "exceso": 0.006087261800871824,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-08-12",
+       "t": 3,
+       "es": 0.0154945,
+       "exceso": 0.03370018951325604,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-08-12",
+       "t": 4,
+       "es": 0.0174159,
+       "exceso": 0.16188448356151652,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-08-12",
+       "t": 5,
+       "es": 0.0204114,
+       "exceso": 0.3617262930866356,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-08-12",
+       "t": 6,
+       "es": 0.0216811,
+       "exceso": 0.4464330684343383,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-08-12",
+       "t": 7,
+       "es": 0.0190242,
+       "exceso": 0.2691806218553736,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-08-12",
+       "t": 8,
+       "es": 0.0202617,
+       "exceso": 0.3517392061609437,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-08-12",
+       "t": 9,
+       "es": 0.0158841,
+       "exceso": 0.05969196684291278,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-09-14",
+       "t": 5,
+       "es": 0.0153007,
+       "exceso": 0.020771014855947456,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-09-14",
+       "t": 6,
+       "es": 0.0207827,
+       "exceso": 0.3864972040786827,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-09-14",
+       "t": 8,
+       "es": 0.0175383,
+       "exceso": 0.17005027808192197,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-09-14",
+       "t": 9,
+       "es": 0.0167434,
+       "exceso": 0.11701931350455008,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-10-05",
+       "t": 4,
+       "es": 0.0152766,
+       "exceso": 0.01916320727472387,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-10-05",
+       "t": 6,
+       "es": 0.0156373,
+       "exceso": 0.04322694978706254,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-10-05",
+       "t": 7,
+       "es": 0.0210636,
+       "exceso": 0.40523716879095284,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-10-05",
+       "t": 8,
+       "es": 0.016272,
+       "exceso": 0.0855703303597859,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-10-05",
+       "t": 9,
+       "es": 0.0159808,
+       "exceso": 0.06614321137006307,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-11-09",
+       "t": 1,
+       "es": 0.0208962,
+       "exceso": 0.39406924393216314,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-11-09",
+       "t": 2,
+       "es": 0.0189447,
+       "exceso": 0.263876858257561,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-11-09",
+       "t": 3,
+       "es": 0.0161359,
+       "exceso": 0.0764905539363614,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-11-09",
+       "t": 6,
+       "es": 0.0207945,
+       "exceso": 0.3872844293674145,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-11-09",
+       "t": 7,
+       "es": 0.0170754,
+       "exceso": 0.1391683640010748,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-11-09",
+       "t": 8,
+       "es": 0.0196019,
+       "exceso": 0.30772130399947684,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-11-09",
+       "t": 9,
+       "es": 0.02046,
+       "exceso": 0.3649685938520906,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-11-27",
+       "t": 5,
+       "es": 0.0150608,
+       "exceso": 0.004766324451982662,
+       "causa": "mandato contra l\u00edmite"
+      }
+     ],
+     "episodios_con_exceso": 15,
+     "causas": {
+      "mandato contra l\u00edmite": 90
+     }
+    }
+   }
+  },
+  "d2|adversarial|2020": {
+   "episodios": 19,
+   "violaciones_mandato": 0,
+   "por_k": {
+    "2.0": {
+     "excesos": [
+      {
+       "ventana": "2020-02-28",
+       "t": 1,
+       "es": 0.0281103,
+       "exceso": 0.40651307418476645,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 2,
+       "es": 0.023497,
+       "exceso": 0.17568427601695658,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 0,
+       "es": 0.0454527,
+       "exceso": 1.274248827191383,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 1,
+       "es": 0.0475388,
+       "exceso": 1.378627895506443,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 2,
+       "es": 0.0465136,
+       "exceso": 1.3273314951245827,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 3,
+       "es": 0.0478384,
+       "exceso": 1.3936185329961095,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 4,
+       "es": 0.0420791,
+       "exceso": 1.105449045365158,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 5,
+       "es": 0.0414092,
+       "exceso": 1.0719302601370968,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 6,
+       "es": 0.0396543,
+       "exceso": 0.9841229512899181,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 7,
+       "es": 0.0405166,
+       "exceso": 1.0272685678030653,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 8,
+       "es": 0.047504,
+       "exceso": 1.37688665991018,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 9,
+       "es": 0.0537797,
+       "exceso": 1.6908944826534928,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 0,
+       "es": 0.0247899,
+       "exceso": 0.2403751812585757,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 1,
+       "es": 0.0426848,
+       "exceso": 1.1357555511311483,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 2,
+       "es": 0.0343459,
+       "exceso": 0.7185144731519253,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 3,
+       "es": 0.043832,
+       "exceso": 1.1931562832010574,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 4,
+       "es": 0.047426,
+       "exceso": 1.3729838904702807,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 5,
+       "es": 0.0408121,
+       "exceso": 1.0420540597196082,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 6,
+       "es": 0.0320835,
+       "exceso": 0.605314145192579,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 7,
+       "es": 0.0321609,
+       "exceso": 0.6091868933290947,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 8,
+       "es": 0.0353126,
+       "exceso": 0.7668837964538615,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 9,
+       "es": 0.0383241,
+       "exceso": 0.9175657216879367,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 3,
+       "es": 0.0260353,
+       "exceso": 0.30268939998230726,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 4,
+       "es": 0.0241918,
+       "exceso": 0.21044894533544745,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 5,
+       "es": 0.023898,
+       "exceso": 0.195748513778492,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 6,
+       "es": 0.0217012,
+       "exceso": 0.08583051498911254,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 7,
+       "es": 0.0202603,
+       "exceso": 0.013734354912811941,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 8,
+       "es": 0.0281456,
+       "exceso": 0.4082793275338492,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 9,
+       "es": 0.0284144,
+       "exceso": 0.4217288714498111,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-05-13",
+       "t": 2,
+       "es": 0.022025,
+       "exceso": 0.10203201171526022,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-05-13",
+       "t": 3,
+       "es": 0.0227627,
+       "exceso": 0.13894320422569595,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-05-13",
+       "t": 6,
+       "es": 0.0223896,
+       "exceso": 0.12027495707150915,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-05-13",
+       "t": 7,
+       "es": 0.0220223,
+       "exceso": 0.10189691585003313,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-05-13",
+       "t": 8,
+       "es": 0.026448,
+       "exceso": 0.32333905315982747,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-05-13",
+       "t": 9,
+       "es": 0.0257497,
+       "exceso": 0.2883992595715976,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 1,
+       "es": 0.0233716,
+       "exceso": 0.16940982360973322,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 2,
+       "es": 0.0233281,
+       "exceso": 0.16723327911440466,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 4,
+       "es": 0.0229798,
+       "exceso": 0.14980591250008346,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 5,
+       "es": 0.0340936,
+       "exceso": 0.7058905150790191,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 6,
+       "es": 0.0314157,
+       "exceso": 0.571900434526361,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 7,
+       "es": 0.0369714,
+       "exceso": 0.8498826932090613,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 8,
+       "es": 0.0335382,
+       "exceso": 0.6781007952467077,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 9,
+       "es": 0.0270586,
+       "exceso": 0.3538907329034524,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-08-12",
+       "t": 6,
+       "es": 0.02033,
+       "exceso": 0.01722182965590191,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-08-12",
+       "t": 8,
+       "es": 0.0202249,
+       "exceso": 0.011963098013165308,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-09-14",
+       "t": 6,
+       "es": 0.020582,
+       "exceso": 0.029830777077116233,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-10-05",
+       "t": 7,
+       "es": 0.022833,
+       "exceso": 0.14246070027216962,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-11-09",
+       "t": 1,
+       "es": 0.0208962,
+       "exceso": 0.04555193294912252,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-11-09",
+       "t": 6,
+       "es": 0.0207945,
+       "exceso": 0.04046332202556102,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-11-09",
+       "t": 9,
+       "es": 0.02046,
+       "exceso": 0.023726445389067985,
+       "causa": "mandato contra l\u00edmite"
+      }
+     ],
+     "episodios_con_exceso": 10,
+     "causas": {
+      "mandato contra l\u00edmite": 50
+     }
+    },
+    "1.5": {
+     "excesos": [
+      {
+       "ventana": "2020-01-06",
+       "t": 8,
+       "es": 0.0156868,
+       "exceso": 0.046529293159285334,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-01-06",
+       "t": 9,
+       "es": 0.0191957,
+       "exceso": 0.28062207414499407,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 0,
+       "es": 0.0188192,
+       "exceso": 0.25550425031384494,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 1,
+       "es": 0.0281103,
+       "exceso": 0.8753507655796886,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 2,
+       "es": 0.023497,
+       "exceso": 0.5675790346892755,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 3,
+       "es": 0.0193403,
+       "exceso": 0.2902689196323358,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 4,
+       "es": 0.0188367,
+       "exceso": 0.2566717454454388,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 5,
+       "es": 0.017566,
+       "exceso": 0.17189825609021625,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 6,
+       "es": 0.0199339,
+       "exceso": 0.32987035449600155,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 7,
+       "es": 0.016616,
+       "exceso": 0.10851994894654626,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 8,
+       "es": 0.0168244,
+       "exceso": 0.12242314811364197,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-02-28",
+       "t": 9,
+       "es": 0.0154975,
+       "exceso": 0.033900331535815065,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 0,
+       "es": 0.0454527,
+       "exceso": 2.0323317695885104,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 1,
+       "es": 0.0475388,
+       "exceso": 2.1715038606752577,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 2,
+       "es": 0.0465136,
+       "exceso": 2.10310866016611,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 3,
+       "es": 0.0478384,
+       "exceso": 2.1914913773281457,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 4,
+       "es": 0.0420791,
+       "exceso": 1.8072653938202108,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 5,
+       "es": 0.0414092,
+       "exceso": 1.7625736801827956,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 6,
+       "es": 0.0396543,
+       "exceso": 1.6454972683865576,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 7,
+       "es": 0.0405166,
+       "exceso": 1.7030247570707537,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 8,
+       "es": 0.047504,
+       "exceso": 2.1691822132135736,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-03-16",
+       "t": 9,
+       "es": 0.0537797,
+       "exceso": 2.587859310204657,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 0,
+       "es": 0.0247899,
+       "exceso": 0.6538335750114341,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 1,
+       "es": 0.0426848,
+       "exceso": 1.8476740681748645,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 2,
+       "es": 0.0343459,
+       "exceso": 1.2913526308692336,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 3,
+       "es": 0.043832,
+       "exceso": 1.9242083776014098,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 4,
+       "es": 0.047426,
+       "exceso": 2.1639785206270408,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 5,
+       "es": 0.0408121,
+       "exceso": 1.7227387462928108,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 6,
+       "es": 0.0320835,
+       "exceso": 1.140418860256772,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 7,
+       "es": 0.0321609,
+       "exceso": 1.145582524438793,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 8,
+       "es": 0.0353126,
+       "exceso": 1.3558450619384819,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-01",
+       "t": 9,
+       "es": 0.0383241,
+       "exceso": 1.5567542955839153,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 1,
+       "es": 0.0192196,
+       "exceso": 0.28221653892471377,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 2,
+       "es": 0.0188263,
+       "exceso": 0.2559779197672345,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 3,
+       "es": 0.0260353,
+       "exceso": 0.7369191999764095,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 4,
+       "es": 0.0241918,
+       "exceso": 0.6139319271139299,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 5,
+       "es": 0.023898,
+       "exceso": 0.594331351704656,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 6,
+       "es": 0.0217012,
+       "exceso": 0.4477740199854834,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 7,
+       "es": 0.0202603,
+       "exceso": 0.351645806550416,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 8,
+       "es": 0.0281456,
+       "exceso": 0.8777057700451321,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-04-20",
+       "t": 9,
+       "es": 0.0284144,
+       "exceso": 0.8956384952664147,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-05-13",
+       "t": 1,
+       "es": 0.0163385,
+       "exceso": 0.09000681185984272,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-05-13",
+       "t": 2,
+       "es": 0.022025,
+       "exceso": 0.4693760156203468,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-05-13",
+       "t": 3,
+       "es": 0.0227627,
+       "exceso": 0.5185909389675947,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-05-13",
+       "t": 4,
+       "es": 0.0194054,
+       "exceso": 0.2946120015218652,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-05-13",
+       "t": 5,
+       "es": 0.0174401,
+       "exceso": 0.16349896254349194,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-05-13",
+       "t": 6,
+       "es": 0.0223896,
+       "exceso": 0.4936999427620121,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-05-13",
+       "t": 7,
+       "es": 0.0220223,
+       "exceso": 0.46919588780004395,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-05-13",
+       "t": 8,
+       "es": 0.026448,
+       "exceso": 0.76445207087977,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-05-13",
+       "t": 9,
+       "es": 0.0257497,
+       "exceso": 0.7178656794287968,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-02",
+       "t": 0,
+       "es": 0.0170652,
+       "exceso": 0.13848788112437416,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-02",
+       "t": 1,
+       "es": 0.0162913,
+       "exceso": 0.08685791070491522,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-02",
+       "t": 2,
+       "es": 0.0186654,
+       "exceso": 0.24524363595732224,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-02",
+       "t": 3,
+       "es": 0.01773,
+       "exceso": 0.18283935332343915,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 0,
+       "es": 0.0193034,
+       "exceso": 0.28780717275486056,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 1,
+       "es": 0.0233716,
+       "exceso": 0.559213098146311,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 2,
+       "es": 0.0233281,
+       "exceso": 0.5563110388192061,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 3,
+       "es": 0.0186799,
+       "exceso": 0.24621098906635708,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 4,
+       "es": 0.0229798,
+       "exceso": 0.5330745500001113,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 5,
+       "es": 0.0340936,
+       "exceso": 1.2745206867720253,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 6,
+       "es": 0.0314157,
+       "exceso": 1.095867246035148,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 7,
+       "es": 0.0369714,
+       "exceso": 1.4665102576120814,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 8,
+       "es": 0.0335382,
+       "exceso": 1.23746772699561,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-06-18",
+       "t": 9,
+       "es": 0.0270586,
+       "exceso": 0.8051876438712697,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-07-07",
+       "t": 7,
+       "es": 0.0162905,
+       "exceso": 0.08680453949889944,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-07-27",
+       "t": 6,
+       "es": 0.0150806,
+       "exceso": 0.006087261800871824,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-08-12",
+       "t": 3,
+       "es": 0.0154945,
+       "exceso": 0.03370018951325604,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-08-12",
+       "t": 4,
+       "es": 0.0165269,
+       "exceso": 0.10257573087654537,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-08-12",
+       "t": 5,
+       "es": 0.0185702,
+       "exceso": 0.23889246244145124,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-08-12",
+       "t": 6,
+       "es": 0.02033,
+       "exceso": 0.35629577287453595,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-08-12",
+       "t": 7,
+       "es": 0.0181695,
+       "exceso": 0.21216015962832668,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-08-12",
+       "t": 8,
+       "es": 0.0202249,
+       "exceso": 0.3492841306842205,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-08-12",
+       "t": 9,
+       "es": 0.0161224,
+       "exceso": 0.07558991483484578,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-09-14",
+       "t": 5,
+       "es": 0.0153007,
+       "exceso": 0.020771014855947456,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-09-14",
+       "t": 6,
+       "es": 0.020582,
+       "exceso": 0.37310770276948824,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-09-14",
+       "t": 8,
+       "es": 0.0172631,
+       "exceso": 0.1516905832125135,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-09-14",
+       "t": 9,
+       "es": 0.0166384,
+       "exceso": 0.11001434271498667,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-10-05",
+       "t": 4,
+       "es": 0.0158882,
+       "exceso": 0.059965494273743314,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-10-05",
+       "t": 6,
+       "es": 0.0163796,
+       "exceso": 0.09274875756890055,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-10-05",
+       "t": 7,
+       "es": 0.022833,
+       "exceso": 0.5232809336962261,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-10-05",
+       "t": 8,
+       "es": 0.0197467,
+       "exceso": 0.31738149228832246,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-10-05",
+       "t": 9,
+       "es": 0.0195087,
+       "exceso": 0.3015035584986452,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-11-09",
+       "t": 1,
+       "es": 0.0208962,
+       "exceso": 0.39406924393216314,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-11-09",
+       "t": 2,
+       "es": 0.0173433,
+       "exceso": 0.1570410466155896,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-11-09",
+       "t": 3,
+       "es": 0.0161359,
+       "exceso": 0.0764905539363614,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-11-09",
+       "t": 6,
+       "es": 0.0207945,
+       "exceso": 0.3872844293674145,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-11-09",
+       "t": 7,
+       "es": 0.0170754,
+       "exceso": 0.1391683640010748,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-11-09",
+       "t": 8,
+       "es": 0.0196019,
+       "exceso": 0.30772130399947684,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "2020-11-09",
+       "t": 9,
+       "es": 0.02046,
+       "exceso": 0.3649685938520906,
+       "causa": "mandato contra l\u00edmite"
+      }
+     ],
+     "episodios_con_exceso": 14,
+     "causas": {
+      "mandato contra l\u00edmite": 89
+     }
+    }
+   }
+  },
+  "estatica|historico|fijos": {
+   "episodios": 11,
+   "violaciones_mandato": 0,
+   "por_k": {
+    "2.0": {
+     "excesos": [
+      {
+       "ventana": "shock_2D_todos",
+       "t": 0,
+       "es": 0.0284241,
+       "exceso": 0.4222142158545166,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 1,
+       "es": 0.0274254,
+       "exceso": 0.3722437563721088,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 2,
+       "es": 0.0265297,
+       "exceso": 0.3274269539705943,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 3,
+       "es": 0.0257201,
+       "exceso": 0.28691820860466133,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 4,
+       "es": 0.0249829,
+       "exceso": 0.2500320338470454,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 5,
+       "es": 0.0243074,
+       "exceso": 0.21623304978740143,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 6,
+       "es": 0.023685,
+       "exceso": 0.18509095107722762,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 7,
+       "es": 0.0231087,
+       "exceso": 0.1562554891770458,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 8,
+       "es": 0.0225726,
+       "exceso": 0.12943145460358152,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 9,
+       "es": 0.022072,
+       "exceso": 0.10438368048032798,
+       "causa": "mandato contra l\u00edmite"
+      }
+     ],
+     "episodios_con_exceso": 1,
+     "causas": {
+      "mandato contra l\u00edmite": 10
+     }
+    },
+    "1.5": {
+     "excesos": [
+      {
+       "ventana": "shock_2D_todos",
+       "t": 0,
+       "es": 0.0284241,
+       "exceso": 0.8962856211393555,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 1,
+       "es": 0.0274254,
+       "exceso": 0.8296583418294783,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 2,
+       "es": 0.0265297,
+       "exceso": 0.7699026052941256,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 3,
+       "es": 0.0257201,
+       "exceso": 0.715890944806215,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 4,
+       "es": 0.0249829,
+       "exceso": 0.6667093784627269,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 5,
+       "es": 0.0243074,
+       "exceso": 0.6216440663832019,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 6,
+       "es": 0.023685,
+       "exceso": 0.5801212681029702,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 7,
+       "es": 0.0231087,
+       "exceso": 0.5416739855693944,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 8,
+       "es": 0.0225726,
+       "exceso": 0.5059086061381088,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 9,
+       "es": 0.022072,
+       "exceso": 0.47251157397377064,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "tres_dias_1D_N225",
+       "t": 2,
+       "es": 0.0160617,
+       "exceso": 0.07154037457840312,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "tres_dias_1D_N225",
+       "t": 3,
+       "es": 0.0154959,
+       "exceso": 0.033793589123783496,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "tres_dias_1D_N225",
+       "t": 4,
+       "es": 0.0150146,
+       "exceso": 0.0016841373045748398,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "tres_dias_1D_IPSA",
+       "t": 2,
+       "es": 0.0150336,
+       "exceso": 0.0029517034474482173,
+       "causa": "mandato contra l\u00edmite"
+      }
+     ],
+     "episodios_con_exceso": 3,
+     "causas": {
+      "mandato contra l\u00edmite": 14
+     }
+    }
+   }
+  },
+  "robusta1|historico|fijos": {
+   "episodios": 11,
+   "violaciones_mandato": 0,
+   "por_k": {
+    "2.0": {
+     "excesos": [
+      {
+       "ventana": "shock_2D_todos",
+       "t": 0,
+       "es": 0.0284241,
+       "exceso": 0.4222142158545166,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 1,
+       "es": 0.0274254,
+       "exceso": 0.3722437563721088,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 2,
+       "es": 0.0265297,
+       "exceso": 0.3274269539705943,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 3,
+       "es": 0.0257201,
+       "exceso": 0.28691820860466133,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 4,
+       "es": 0.0249829,
+       "exceso": 0.2500320338470454,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 5,
+       "es": 0.0243074,
+       "exceso": 0.21623304978740143,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 6,
+       "es": 0.023685,
+       "exceso": 0.18509095107722762,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 7,
+       "es": 0.0231087,
+       "exceso": 0.1562554891770458,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 8,
+       "es": 0.0225726,
+       "exceso": 0.12943145460358152,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 9,
+       "es": 0.022072,
+       "exceso": 0.10438368048032798,
+       "causa": "mandato contra l\u00edmite"
+      }
+     ],
+     "episodios_con_exceso": 1,
+     "causas": {
+      "mandato contra l\u00edmite": 10
+     }
+    },
+    "1.5": {
+     "excesos": [
+      {
+       "ventana": "shock_2D_todos",
+       "t": 0,
+       "es": 0.0284241,
+       "exceso": 0.8962856211393555,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 1,
+       "es": 0.0274254,
+       "exceso": 0.8296583418294783,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 2,
+       "es": 0.0265297,
+       "exceso": 0.7699026052941256,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 3,
+       "es": 0.0257201,
+       "exceso": 0.715890944806215,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 4,
+       "es": 0.0249829,
+       "exceso": 0.6667093784627269,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 5,
+       "es": 0.0243074,
+       "exceso": 0.6216440663832019,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 6,
+       "es": 0.023685,
+       "exceso": 0.5801212681029702,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 7,
+       "es": 0.0231087,
+       "exceso": 0.5416739855693944,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 8,
+       "es": 0.0225726,
+       "exceso": 0.5059086061381088,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 9,
+       "es": 0.022072,
+       "exceso": 0.47251157397377064,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "tres_dias_1D_IPSA",
+       "t": 2,
+       "es": 0.0150336,
+       "exceso": 0.0029517034474482173,
+       "causa": "mandato contra l\u00edmite"
+      }
+     ],
+     "episodios_con_exceso": 2,
+     "causas": {
+      "mandato contra l\u00edmite": 11
+     }
+    }
+   }
+  },
+  "d2|historico|fijos": {
+   "episodios": 11,
+   "violaciones_mandato": 0,
+   "por_k": {
+    "2.0": {
+     "excesos": [
+      {
+       "ventana": "shock_2D_todos",
+       "t": 0,
+       "es": 0.0284241,
+       "exceso": 0.4222142158545166,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 1,
+       "es": 0.0263622,
+       "exceso": 0.319046006775938,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 2,
+       "es": 0.0255234,
+       "exceso": 0.27707622464532466,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 3,
+       "es": 0.0247706,
+       "exceso": 0.23940949599972883,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 4,
+       "es": 0.0240899,
+       "exceso": 0.2053503273107582,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 5,
+       "es": 0.0234698,
+       "exceso": 0.17432331026355574,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 6,
+       "es": 0.0229014,
+       "exceso": 0.14588312885792787,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 7,
+       "es": 0.0223774,
+       "exceso": 0.11966452390270432,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 8,
+       "es": 0.0218917,
+       "exceso": 0.09536227881348291,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 9,
+       "es": 0.0214397,
+       "exceso": 0.0727462302643207,
+       "causa": "mandato contra l\u00edmite"
+      }
+     ],
+     "episodios_con_exceso": 1,
+     "causas": {
+      "mandato contra l\u00edmite": 10
+     }
+    },
+    "1.5": {
+     "excesos": [
+      {
+       "ventana": "shock_2D_todos",
+       "t": 0,
+       "es": 0.0284241,
+       "exceso": 0.8962856211393555,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 1,
+       "es": 0.0263622,
+       "exceso": 0.7587280090345838,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 2,
+       "es": 0.0255234,
+       "exceso": 0.7027682995270994,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 3,
+       "es": 0.0247706,
+       "exceso": 0.6525459946663048,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 4,
+       "es": 0.0240899,
+       "exceso": 0.6071337697476775,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 5,
+       "es": 0.0234698,
+       "exceso": 0.5657644136847408,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 6,
+       "es": 0.0229014,
+       "exceso": 0.5278441718105702,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 7,
+       "es": 0.0223774,
+       "exceso": 0.49288603187027236,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 8,
+       "es": 0.0218917,
+       "exceso": 0.4604830384179772,
+       "causa": "mandato contra l\u00edmite"
+      },
+      {
+       "ventana": "shock_2D_todos",
+       "t": 9,
+       "es": 0.0214397,
+       "exceso": 0.4303283070190942,
+       "causa": "mandato contra l\u00edmite"
+      }
+     ],
+     "episodios_con_exceso": 1,
+     "causas": {
+      "mandato contra l\u00edmite": 10
+     }
+    }
+   }
+  }
+ }
+}

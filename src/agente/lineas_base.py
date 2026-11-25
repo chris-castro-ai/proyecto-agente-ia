@@ -63,3 +63,43 @@ def pesos_de_plan(w0, plan):
             w = v
         W.append(w.copy())
     return np.array(W)
+
+
+class Recocido:
+    def __init__(self, M: Modelo, p_plan=C.P_ADV, iteraciones=2000, temp0=None, enfriamiento=None, semilla=0):
+        self.M, self.p_plan, self.it, self.semilla = M, p_plan, iteraciones, semilla
+        self.temp0, self.enf = temp0, enfriamiento
+        self.evaluaciones = 0                    # secuencias × escenarios evaluados
+
+    def objetivo(self, h0, w0, b0, plan, Z, Ub):
+        self.evaluaciones += len(Ub)
+        W = pesos_de_plan(w0, plan)
+        return float(simular_secuencia(self.M, h0, w0, b0, W, Z, Ub, self.p_plan).mean())
+
+    def planificar(self, h0, w0, b0, Z, Ub):
+        """Z (S, T, N) y Ub (S, T) definen los escenarios del objetivo."""
+        rng = np.random.default_rng(self.semilla)
+        T = Ub.shape[1]
+        plan = np.zeros(T, dtype=int)
+        f = self.objetivo(h0, w0, b0, plan, Z, Ub)
+        mejor, fmejor = plan.copy(), f
+        temp = self.temp0 if self.temp0 is not None else 0.05 * f
+        enf = self.enf if self.enf is not None else (1e-3) ** (1 / self.it)
+
+        for _ in range(self.it):
+            cand = plan.copy()
+            cand[rng.integers(T)] = rng.integers(len(MOV))
+            fc = self.objetivo(h0, w0, b0, cand, Z, Ub)
+            if fc <= f or rng.uniform() < np.exp(-(fc - f) / max(temp, 1e-15)):
+                plan, f = cand, fc
+                if f < fmejor:
+                    mejor, fmejor = plan.copy(), f
+            temp *= enf
+
+        return pesos_de_plan(w0, mejor), fmejor
+
+
+def escenarios_modelo(S, T=C.T, N=C.N, semilla=12345):
+    """Escenarios del modelo de planificación, independientes de los sorteos de evaluación."""
+    rng = np.random.default_rng(semilla)
+    return rng.standard_normal((S, T, N)), rng.uniform(size=(S, T))

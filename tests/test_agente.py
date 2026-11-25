@@ -5,7 +5,7 @@ import numpy as np
 import pytest
 
 from agente import config as C
-from agente.agente import Agente, Buscador, EstadoAgente
+from agente.agente import Agente, Buscador, EstadoAgente, decidir_d2, valores_d2
 from agente.calibracion import calibrar
 from agente.datos import cargar
 from agente.entorno import Modelo, grilla_mandato, legales
@@ -30,6 +30,17 @@ def estados(cal, n, semilla=0, b=None):
 
 def robusta(M, h, w, b):
     return min(legales(w), key=lambda w2: M.costo(h, w, w2) + M.peor_es(h, w2, b))
+
+
+def test_d2_vectorizada_igual_a_recursiva(cal):
+    """Con un solo nivel de shock, valores_d2 da los mismos valores que el árbol recursivo de profundidad 2."""
+    M = Modelo(cal, c0=0.004, niveles=(1.0,))
+    for h, w, b in estados(cal, 3, semilla=1):
+        _, vr, val_r = Buscador(M, 2).decidir(h, w, b)
+        acc, vv = valores_d2(M, h, w, b)
+        rec = {tuple(a.round(6)): v for v, a in val_r}
+        for a, v in zip(acc, vv):
+            assert v == pytest.approx(rec[tuple(a.round(6))], abs=1e-10)
 
 
 def test_proposicion_d1_es_robusta_con_medio_costo(cal):

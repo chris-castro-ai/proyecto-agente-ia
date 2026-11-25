@@ -91,6 +91,86 @@ class Buscador:
         return mw, float(mejor), valores
 
 
+# ---------------- profundidad 2 vectorizada ----------------
+def _es(M, H, W, K):
+    X = W * np.exp(H)
+    return K * np.sqrt(np.einsum("...i,ij,...j->...", X, M.R, X))
+
+
+def _pron(M, H):
+    return M.mu + (H - M.mu) @ M.phi.T
+
+
+def _mixto(M, ramas, factible):
+    """ramas (..., K) con la rama 0 = calma; factible (..., K) booleano."""
+    peor = np.where(factible, ramas, np.inf).min(axis=-1)
+    peor = np.where(np.isfinite(peor), peor, 0.0)       # filas sin rama factible se descartan más arriba
+    return M.p_adv * peor + (1 - M.p_adv) * ramas[..., 0]
+
+
+def valores_d2(M: Modelo, h, w, b):
+    """Valor exacto de cada acción de la raíz a profundidad 2 (mismo árbol que Buscador(M, 2)).
+
+    Raíz gestor → mercado mixto con puntos sigma → gestor → mercado mixto sin ruido → hoja.
+    Las K·J posiciones hijas de cada acción se evalúan como un tensor, con máscaras de presupuesto.
+    Los ejes de los arreglos: K ramas del mercado hoy, J puntos sigma, K' y K'' ramas de mañana y
+    pasado mañana, A' acciones del gestor mañana, N mercados.
+    """
+    from . import config as C
+    claves = [None] + list(M.shocks)
+    U = np.array([np.zeros(M.N)] + [M.shocks[k][0] for k in claves[1:]])   # (K, N) salto de h por rama
+    cb = np.array([0.0] + [M.shocks[k][1] for k in claves[1:]])          # (K,) gasto de cada rama
+    E = np.array(M.sigma_pts)                                              # (J, N) ruido
+    K_ES, p = C.K_ES, M.p_adv
+
+    acc = legales(w)                     # acciones de la raíz
+    vals = []
+    m = _pron(M, h)
+    fact0 = cb <= b + 1e-9               # ramas que el presupuesto permite hoy
+    for wa in acc:
+        # día 1: el gestor fija wa y el mercado responde con cada rama
+        c = M.costo(h, w, wa)
+        m1 = m + U                                               # (K, N)
+        es_hoy = _es(M, m1, wa, K_ES)                            # (K,)
+        b1 = b - cb                                              # presupuesto tras cada rama
+
+        # día 2: desde cada h posible (rama × punto sigma) el gestor elige entre las acciones Wp
+        H1 = m1[:, None, :] + E[None, :, :]                      # (K, J, N)
+        Wp = np.array(legales(wa))                               # (A', N)
+        amp = M.c0 * np.exp(M.gamma * (H1 - M.mu))               # costo por unidad rotada
+        costo_h = np.einsum("kjn,an->kja", amp, np.abs(Wp - wa))  # (K, J, A')
+        m2k = _pron(M, H1)[:, :, None, :] + U[None, None]        # (K, J, K', N)
+        es1 = _es(M, m2k[:, :, :, None, :], Wp[None, None, None], K_ES)   # (K, J, K', A')
+        b2 = b1[:, None] - cb[None, :]
+        fact1 = cb[None, :] <= b1[:, None] + 1e-9
+
+        # hoja: ES de pasado mañana bajo el peor shock que aún cabe en el presupuesto
+        m3k = _pron(M, m2k)[:, :, :, None, :] + U                # (K, J, K', K'', N)
+        es_hoja = _es(M, m3k[..., None, :], Wp, K_ES)            # (K, J, K', K'', A')
+        fact2 = cb[None, None, :] <= b2[:, :, None] + 1e-9
+        peor = np.where(fact2[:, None, :, :, None], es_hoja, -np.inf).max(axis=3)
+
+        # ramas con presupuesto negativo (shock infactible en el nivel 1) no tienen hoja factible; se
+        # descartan más arriba con fact1, pero se deja un valor finito para que p = 0 no dé 0·(−∞)
+        peor = np.where(np.isfinite(peor), peor, 0.0)
+        hoja = -(p * peor + (1 - p) * es_hoja[:, :, :, 0, :])
+
+        # se sube por el árbol: nodo mixto de mañana, mejor acción, promedio del ruido, nodo de hoy
+        ramas1 = -es1 + hoja
+        f1 = np.broadcast_to(fact1[:, None, :, None], ramas1.shape)
+        mk1 = _mixto(M, np.moveaxis(ramas1, 2, -1), np.moveaxis(f1, 2, -1))   # (K, J, A')
+        hijo = (-costo_h + mk1).max(axis=-1)
+        ramas0 = -es_hoy + hijo.mean(axis=1)
+        vals.append(-c + _mixto(M, ramas0, fact0))
+    return acc, np.array(vals)
+
+
+def decidir_d2(M, h, w, b):
+    acc, v = valores_d2(M, h, w, b)
+    i = int(np.argmax(v))
+    return acc[i], float(v[i]), [(float(x), a) for x, a in zip(v, acc)]
+
+
 # ---------------- agente ----------------
 @dataclass
 class EstadoAgente:
@@ -134,9 +214,13 @@ class Agente:
     def deliberar(self, s: EstadoAgente):
         t0 = time.perf_counter()
         M = self.modelo_de_planificacion(s)
-        B = Buscador(M, self.d)
-        w2, v, valores = B.decidir(s.h, s.w, s.b_hat)
-        nodos = B.nodos
+        if self.d == 2:
+            w2, v, valores = decidir_d2(M, s.h, s.w, s.b_hat)
+            nodos = None
+        else:
+            B = Buscador(M, self.d)
+            w2, v, valores = B.decidir(s.h, s.w, s.b_hat)
+            nodos = B.nodos
 
         if self.umbral_rotar > 0:
             v_mant = next(x for x, a in valores if np.allclose(a, s.w))

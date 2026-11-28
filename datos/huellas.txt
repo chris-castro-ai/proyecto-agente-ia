@@ -1,0 +1,2 @@
+53d31bad25d7b937c018275925ac3a262f8c85de485eed65798c881cdce54984  datos/ohlc.csv
+830995ac47e0fadfbf405640961418dd48445a1c58aabd01dc5ea9a03917bc0b  datos/ipsa_investing.csv

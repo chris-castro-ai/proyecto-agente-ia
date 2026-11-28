@@ -20,6 +20,9 @@ Notación que se repite en todo el paquete (N = 5 mercados):
   K      ramas del mercado: calma + N · |NIVELES| shocks = 16
   J      puntos sigma del ruido: 2N = 10
   L      pérdida acumulada del episodio (costos + ES de cada día)
+
+AIMA §2.4: modelo de transición. §5.3 (pp. 156-161): función de evaluación en la hoja.
+§3.1 (pp. 63-66): legales cumple el papel de ACTIONS(s) del problema de búsqueda.
 """
 import itertools
 from dataclasses import dataclass, field

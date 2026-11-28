@@ -4,6 +4,9 @@ El agente percibe la log-volatilidad h_t. Para cada mercado y día,
     σ²_P = ln(High/Low)² / (4 ln 2)      (Parkinson, 1980)
 y h_t = ½ ln(media de σ²_P en los últimos SUAVIZADO días). El promedio usa solo el día t y los
 anteriores.
+
+AIMA §2.3: los sensores. El agente percibe la volatilidad al cierre; el presupuesto del
+adversario y su próxima jugada no se observan.
 """
 from pathlib import Path
 

@@ -6,6 +6,8 @@ mercado y J = 2N puntos sigma solo en el primer nodo de azar:
     d2: hojas = A K J A' K'
 Cada hoja evalúa el ES bajo los K'' shocks del día siguiente.
 Uso: uv run python -m agente.costo   (escribe experimentos/costo.json)
+
+AIMA §5.5 (pp. 164-168): costo de expectiminimax en nodos y tiempo.
 """
 import json
 import time

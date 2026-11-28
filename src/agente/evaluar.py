@@ -10,6 +10,8 @@ Observación del presupuesto en el adversarial:
   exacta   el agente descuenta el costo del shock realizado;
   ruidosa  el agente no ve el shock y lo infiere de la sorpresa, como en el histórico.
 En el histórico la volatilidad es la realizada y no hay adversario.
+
+AIMA §2.1 (pp. 36-39, Fig. 2.1): el ciclo agente-entorno. §2.3: la medida de desempeño.
 """
 import dataclasses
 import json

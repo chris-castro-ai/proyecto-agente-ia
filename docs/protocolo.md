@@ -1,4 +1,4 @@
-# Protocolo de evaluación de P07 (antes de abrir la prueba 2021-2025)
+# Protocolo de evaluación del agente (antes de abrir la prueba 2021-2025)
 
 Este documento fija, antes de abrir el conjunto de prueba 2021-2025, todo lo que decide un
 resultado: la medida de desempeño, los datos, las políticas, los mundos, las hipótesis con sus

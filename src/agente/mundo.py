@@ -5,6 +5,8 @@ Bernoulli diaria del ataque. Se sortean todos los días, haya ataque o no, y tod
 enfrentan el mismo azar (números aleatorios comunes).
 La simulación vectorizada usa el adversario voraz. Si ataca, elige el shock factible que más sube
 el ES de mañana para los pesos que el gestor acaba de fijar.
+
+AIMA §2.3: entorno multiagente, estocástico y secuencial; aquí se sortea su azar.
 """
 import numpy as np
 

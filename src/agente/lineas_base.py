@@ -10,6 +10,8 @@
   Con el objetivo "modelo" minimiza la pérdida media en S escenarios del modelo de planificación
   (es la línea base). Con el objetivo "semilla" optimiza sobre el mismo episodio que se evalúa y
   sirve solo como cota de referencia.
+
+AIMA §4.1 (pp. 110-119): el recocido simulado es búsqueda local en lazo abierto.
 """
 import numpy as np
 

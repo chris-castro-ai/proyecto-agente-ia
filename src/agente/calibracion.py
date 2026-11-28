@@ -6,6 +6,8 @@ El presupuesto del adversario B se mide con la suma de distancias de Mahalanobis
 ventanas de T días: B es el percentil 95 de esa suma menos su media. B mide cuánta más sorpresa
 trae una ventana de estrés que una ventana típica.
 R es la matriz de correlación de los retornos diarios y se usa en el ES del portafolio.
+
+AIMA §2.4 (pp. 47-60): el modelo de transición del agente basado en modelo sale de aquí.
 """
 import json
 from dataclasses import dataclass, asdict

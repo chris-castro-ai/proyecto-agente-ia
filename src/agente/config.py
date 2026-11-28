@@ -1,6 +1,8 @@
 """Parámetros del experimento.
 
 Cada número que cambia los resultados está definido en este archivo.
+
+AIMA §2.3 (pp. 42-47): fija la medida de desempeño (P de PEAS) y los límites de los actuadores.
 """
 from scipy import stats
 
